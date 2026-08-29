@@ -25,6 +25,7 @@ ShopLuxe is a highly polished, visually striking front-end e-commerce applicatio
 
 ### Prerequisites
 
+
 - Node.js (v16+ recommended)
 - npm or yarn
 
